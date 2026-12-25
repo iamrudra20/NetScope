@@ -1,59 +1,122 @@
-# NetScope — Network Traffic Analyzer
 
-NetScope is an educational, responsive network-traffic dashboard with a FastAPI backend, SQLite metadata store, REST APIs, WebSocket updates and a demo traffic simulator.
+NetScope — Network Traffic Analyzer
 
-## Current implementation status
+NetScope is an educational network monitoring and cybersecurity project designed to explore network traffic, packet information, traffic analytics, and security alerts.
 
-- Working demo-mode traffic simulator and packet metadata persistence.
-- Dashboard metrics and charts backed by API data.
-- Packet explorer with search/protocol filter and CSV export.
-- IP address summary, alerts/log views, monitoring controls.
-- WebSocket broadcasts of updated dashboard stats.
-- Responsive UI for desktop, tablet and mobile.
-- Scapy interface discovery is optional.
+Live Demo
 
-**Not yet implemented:** actual Scapy live packet capture agent, production authentication/multi-user authorization, advanced threat heuristics and full production hardening. The Live mode endpoint deliberately returns HTTP 501 instead of pretending to capture traffic. Do not expose this starter publicly with sensitive data until authentication and deployment security are added.
+🌐 "Open NetScope" (https://netscope-flame.vercel.app)
 
-## Run locally
+«Demo limitation: The hosted website currently uses synthetic sample traffic and illustrative security alerts. It does not capture actual network packets from your device. The backend starter is separate and is not connected to the hosted demo.»
 
-Requirements: Python 3.11+, Node.js 20+.
+Features
 
-Terminal 1:
-```bash
+- Dashboard for network activity overview
+- Live Monitor with start, pause, and clear controls (demo traffic)
+- Packet Explorer with search and protocol filters
+- Traffic analytics and IP summaries
+- Illustrative security alerts
+- Monitoring logs
+- Responsive interface for desktop and mobile
+- FastAPI backend starter
+- Optional network interface discovery using Scapy
+
+Technology Stack
+
+Frontend
+
+- React
+- Vite
+- JavaScript
+- CSS
+
+Backend
+
+- Python
+- FastAPI
+- SQLite
+- WebSockets (starter architecture)
+- Scapy (optional interface discovery)
+
+Project Structure
+
+NetScope/
+├── frontend/
+└── backend/
+
+Run Locally
+
+Requirements
+
+- Python 3.11+
+- Node.js 20+
+
+1. Start the Backend
+
 cd backend
 python -m venv .venv
-# Windows: .venv\\Scripts\\activate
+
+Activate the environment:
+
+Windows
+
+.venv\Scripts\activate
+
+macOS / Linux
+
 source .venv/bin/activate
+
+Install dependencies and start the server:
+
 pip install -r requirements.txt
 uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
-```
 
-Terminal 2:
-```bash
+2. Start the Frontend
+
+Open another terminal:
+
 cd frontend
 npm install
 npm run dev
-```
 
-Open http://localhost:5173. Start Demo Monitoring from the dashboard. API docs: http://localhost:8000/docs.
+Open the local frontend:
 
-## Configuration
+"http://localhost:5173"
 
-Set `VITE_API_URL` in the frontend environment if the API is not at `http://localhost:8000`. Set `CORS_ORIGINS` in the backend to a comma-separated list of trusted frontend origins. Never use wildcard CORS with credentials in production.
+Backend API documentation:
 
-## Deployment notes
+"http://localhost:8000/docs"
 
-The demo backend can run on a normal Python web host. The frontend can be built with `npm run build` and hosted on a static host. Set `VITE_API_URL` to the backend URL and configure backend CORS accordingly. WebSockets must be supported by the backend host.
+Current Implementation Status
 
-Raw packet capture cannot run inside a normal browser or static frontend host. A future live agent must run on an authorized Linux host with appropriate packet-capture capabilities, send only minimized metadata over authenticated TLS, and enforce interface allow-lists. Do not capture networks without explicit authorization.
+NetScope is currently an educational project with a working frontend demo and a separate backend starter.
 
-## Tests
+The following are not yet implemented as production features:
 
-```bash
-cd backend
-pytest
-```
+- Actual live packet capture using Scapy
+- Production authentication and multi-user access
+- Advanced threat detection and security heuristics
+- Production-level backend deployment and hardening
 
-## Important
+The live monitoring interface currently demonstrates simulated traffic. The live-mode backend endpoint is not implemented yet.
 
-The demo generator uses documentation-only TEST-NET IP address ranges for simulated remote endpoints. All generated values are synthetic.
+Future Scope
+
+- Integrate authorized live packet capture
+- Connect frontend with the backend API
+- Add advanced traffic analysis
+- Improve security alert detection
+- Add user authentication
+- Deploy the backend with WebSocket support
+
+Responsible Use
+
+Use network monitoring features only on networks and devices you own or have explicit permission to monitor.
+
+Sample IP addresses and traffic shown in the demo are illustrative.
+
+Author
+
+Rudra Pratap Singh
+
+GitHub: "@iamrudra20" (https://github.com/iamrudra20)
