@@ -174,4 +174,4 @@ NetScope — Making Network Monitoring Easier to Explore.
 
 Dashboard — Mobile View
 
-"NetScope Dashboard" (Screenshot_20261230-141243.jpg)
+![NetScope Dashboard](Screenshot_20261230-141243.jpg)
