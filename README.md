@@ -170,8 +170,21 @@ Rudra Pratap Singh
 
 NetScope — Making Network Monitoring Easier to Explore.
 
-📸 Screenshots
 
-Dashboard — Mobile View
+## 📸 Screenshots
 
+### Dashboard
 ![NetScope Dashboard](Screenshot_20261230-141243.jpg)
+
+### More Interface Views
+
+| Screenshot 2 | Screenshot 3 |
+|---|---|
+| ![View 2](Screenshot_20261230-141259.jpg) | ![View 3](Screenshot_20261230-141332.jpg) |
+
+| Screenshot 4 | Screenshot 5 |
+|---|---|
+| ![View 4](Screenshot_20261230-141342.jpg) | ![View 5](Screenshot_20261230-141345.jpg) |
+
+### Additional View
+![View 6](Screenshot_20261230-141349.jpg)
