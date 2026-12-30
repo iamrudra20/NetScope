@@ -169,3 +169,9 @@ Rudra Pratap Singh
 ⭐ If you find this project interesting, consider giving the repository a star!
 
 NetScope — Making Network Monitoring Easier to Explore.
+
+📸 Screenshots
+
+Dashboard — Mobile View
+
+"NetScope Dashboard" (Screenshot_20261230-141243.jpg)
